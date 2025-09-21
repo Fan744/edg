@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Studies Academy</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-brand">
+                <h1>🌍 Global Studies Academy</h1>
+            </div>
+            <div class="nav-menu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#courses" class="nav-link">Courses</a>
+                <a href="#progress" class="nav-link">Progress</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="section active">
+            <div class="hero">
+                <h2>Learn About Our World</h2>
+                <p>Explore geography, cultures, history, and global connections through interactive lessons</p>
+                <button class="cta-btn" onclick="showSection('courses')">Start Learning</button>
+            </div>
+        </section>
+
+        <section id="courses" class="section">
+            <h2>Course Categories</h2>
+            <div class="course-grid">
+                <div class="course-card" onclick="loadCourse('geography')">
+                    <div class="course-icon">🗺️</div>
+                    <h3>World Geography</h3>
+                    <p>Countries, capitals, physical features</p>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 0%"></div>
+                    </div>
+                </div>
+                <div class="course-card" onclick="loadCourse('cultures')">
+                    <div class="course-icon">🏛️</div>
+                    <h3>World Cultures</h3>
+                    <p>Traditions, languages, customs</p>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 0%"></div>
+                    </div>
+                </div>
+                <div class="course-card" onclick="loadCourse('history')">
+                    <div class="course-icon">📚</div>
+                    <h3>Global History</h3>
+                    <p>Major events and civilizations</p>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 0%"></div>
+                    </div>
+                </div>
+                <div class="course-card" onclick="loadCourse('economics')">
+                    <div class="course-icon">💰</div>
+                    <h3>Global Economics</h3>
+                    <p>Trade, resources, development</p>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 0%"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="lesson" class="section">
+            <div class="lesson-header">
+                <button class="back-btn" onclick="showSection('courses')">← Back to Courses</button>
+                <h2 id="lesson-title">Lesson Title</h2>
+            </div>
+            <div class="lesson-content">
+                <div id="lesson-body"></div>
+                <div class="lesson-actions">
+                    <button id="prev-btn" onclick="previousQuestion()" disabled>Previous</button>
+                    <button id="next-btn" onclick="nextQuestion()">Next</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="progress" class="section">
+            <h2>Your Progress</h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3 id="total-lessons">0</h3>
+                    <p>Lessons Completed</p>
+                </div>
+                <div class="stat-card">
+                    <h3 id="total-score">0%</h3>
+                    <p>Average Score</p>
+                </div>
+                <div class="stat-card">
+                    <h3 id="streak">0</h3>
+                    <p>Day Streak</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
